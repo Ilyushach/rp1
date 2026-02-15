@@ -1,0 +1,8 @@
+cs = input("Введите число: ")
+ds = int (cs, 16)
+s = "0123456789ABCDEFGHIJ"
+o = ""
+while ds > 0:
+    o = s[ds % 20] + o
+    ds = ds // 20
+print("Ответ: ",o)
