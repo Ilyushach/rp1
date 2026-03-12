@@ -1,0 +1,6 @@
+import struct
+a = list(map(float, input("Введите числа: ").split()))
+for x in a:
+    bits = ''.join(f'{b:08b}' for b in struct.pack('>d', x))
+    print(x, "=", bits)
+print("Сумма:", sum(a))
